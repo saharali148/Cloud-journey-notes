@@ -1,4 +1,4 @@
-# Cloud-journey-notes
+# linux Day 1-7
 first day in linux 
 ls = list All 
 cd = change directory
